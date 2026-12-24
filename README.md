@@ -2,6 +2,10 @@
 
 DevPulse é um aplicativo de desktop para Windows que acompanha o uso de recursos durante o desenvolvimento, com atenção especial à memória do WSL 2. Quando a RAM do WSL começa a acabar, o VS Code pode perder a conexão com o ambiente Linux. O DevPulse avisa quando os limites configurados são atingidos e ajuda a identificar o que está consumindo memória.
 
+<p align="center">
+  <a href="https://github.com/AugustoGitH/DEVPULSE_SHOWCASE#start-of-content"><img src="media/star-devpulse.svg" width="820" alt="Augusto Westphal convida você a dar uma estrela ao DevPulse no GitHub." /></a>
+</p>
+
 <img src="screenshots/painel.png" alt="Painel do DevPulse com 68% de RAM em uso e 2,5 GB de cache" width="279">
 
 ## O que você pode fazer
