@@ -39,3 +39,7 @@ O modo compacto mantém os indicadores à vista com menos espaço na tela.
 O DevPulse usa Tauri, Rust, React e TypeScript. A interface é inspirada no Windows 95.
 
 As imagens foram capturadas na prévia da versão 0.5.0 com dados de demonstração.
+
+## Licença
+
+O DevPulse é software proprietário. A versão beta oficial pode ser utilizada gratuitamente, conforme a [licença de uso](LICENSE) e os [Termos de Uso](https://augustogith.github.io/devpulse-app/termos-de-uso/). Os componentes de terceiros permanecem sujeitos às suas próprias licenças.
